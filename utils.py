@@ -16,6 +16,7 @@ def divide(a, b):
    result = a /b
    return result
 
+<<<<<<< HEAD
 
 def fact(n):
    if n < 1:
@@ -26,3 +27,12 @@ def fact(n):
       result *= i
    return result
    
+=======
+def power(x, y):
+  return x**y
+
+
+# Example usage:
+print(power(2, 3))
+print("Micheal is here")
+>>>>>>> ac48b16ada990de0931733b3a929344548dbfb92
