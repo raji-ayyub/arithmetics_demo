@@ -23,3 +23,13 @@ def power(x, y):
 # Example usage:
 print(power(2, 3))
 print("Micheal is here")
+
+def fact(n):
+   if n < 1:
+      return 1
+
+   result = 1
+   for i in range(2, n+1):
+      result *= i
+   return result
+   
