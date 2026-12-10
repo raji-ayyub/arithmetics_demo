@@ -17,6 +17,16 @@ def divide(a, b):
    return result
 
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+def power(x, y):
+  return x**y
+
+
+# Example usage:
+print(power(2, 3))
+print("Micheal is here")
+>>>>>>> 163c7e780b2a883491b6b1afa23572d1623f5c04
 
 def fact(n):
    if n < 1:
@@ -27,6 +37,7 @@ def fact(n):
       result *= i
    return result
    
+<<<<<<< HEAD
 =======
 def power(x, y):
   return x**y
@@ -36,3 +47,5 @@ def power(x, y):
 print(power(2, 3))
 print("Micheal is here")
 >>>>>>> ac48b16ada990de0931733b3a929344548dbfb92
+=======
+>>>>>>> 163c7e780b2a883491b6b1afa23572d1623f5c04
