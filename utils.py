@@ -10,3 +10,8 @@ def add(a, b):
 def multiply(a, d):
    result = (a * d)
    return result
+
+
+def divide(a, b):
+   result = a /b
+   return result
