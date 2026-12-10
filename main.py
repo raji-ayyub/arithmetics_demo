@@ -1,2 +1,4 @@
-def add(a, b):
-    return (a + b)
+from utils import subtract, add
+
+add_result = add(3, 4)
+sub_result = subtract(5, 2)
